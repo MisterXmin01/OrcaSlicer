@@ -1,0 +1,3 @@
+[submodule "deps_src/npt-core"]
+	path = deps_src/npt-core
+	url = https://github.com/MisterXmin01/npt-core.git
